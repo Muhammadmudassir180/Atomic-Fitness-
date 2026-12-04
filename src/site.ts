@@ -3,6 +3,32 @@
 export const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.atomicfitness.app'
 export const PLAY_SUBSCRIPTIONS_URL =
   'https://play.google.com/store/account/subscriptions?sku=plus&package=com.atomicfitness.app'
+export const SITE_URL = 'https://atomicfitness.kerasflow.com'
+
+// Wording follows the Play listing (Store listing/listing-text.txt), which no longer says "3D".
+// Per-route <title> and meta description: used by App (tab title) and scripts/prerender.mjs (HTML head, sitemap).
+export const PAGES: Record<string, { title: string; description: string }> = {
+  '/': {
+    title: 'Atomic Fitness: workout plans, a video coach and food tracking',
+    description:
+      'A training plan built around your week, a video coach for every lift, and food tracking from biryani to salads. Free on Android, no account needed.',
+  },
+  '/features': {
+    title: 'Features · Atomic Fitness',
+    description:
+      'Workouts, a video coach for every lift, food and progress in one place. It works offline, and your workouts and food stay on your phone.',
+  },
+  '/plus': {
+    title: 'Plus · Atomic Fitness',
+    description:
+      'The app is free, with no account needed. Plus is a monthly or yearly subscription through Google Play that opens every feature.',
+  },
+  '/support': {
+    title: 'Support · Atomic Fitness',
+    description: 'Answers to what people ask most about Atomic Fitness. For anything else, email us and a person will reply.',
+  },
+}
+
 // Same address the privacy page already publishes.
 export const SUPPORT_EMAIL = 'mudassirworks01@gmail.com'
 

@@ -6,13 +6,7 @@ import Features from './pages/Features'
 import Home from './pages/Home'
 import Plus from './pages/Plus'
 import Support from './pages/Support'
-
-const TITLES: Record<string, string> = {
-  '/': 'Atomic Fitness: workout plans, a 3D coach and food tracking',
-  '/features': 'Features · Atomic Fitness',
-  '/plus': 'Plus · Atomic Fitness',
-  '/support': 'Support · Atomic Fitness',
-}
+import { PAGES } from './site'
 
 function NotFound() {
   return (
@@ -27,7 +21,7 @@ function NotFound() {
 export default function App() {
   const location = useLocation()
   useEffect(() => {
-    document.title = TITLES[location.pathname] ?? 'Atomic Fitness'
+    document.title = PAGES[location.pathname.replace(/\/+$/, '') || '/']?.title ?? 'Page not found · Atomic Fitness'
   }, [location.pathname])
 
   return (
