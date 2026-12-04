@@ -30,7 +30,7 @@ export const PAGES: Record<string, { title: string; description: string }> = {
 }
 
 // Same address the privacy page already publishes.
-export const SUPPORT_EMAIL = 'mudassirworks01@gmail.com'
+export const SUPPORT_EMAIL = 'kerasflow01@gmail.com'
 
 export type Coach = 'woman' | 'man'
 
